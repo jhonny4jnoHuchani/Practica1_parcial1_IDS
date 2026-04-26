@@ -1,0 +1,9 @@
+D:\Carrera\7mo Semestre\ing-sofw\codigo c#\Ejercicio1_practica1\bin\Debug\Ejercicio1_practica1.exe.config
+D:\Carrera\7mo Semestre\ing-sofw\codigo c#\Ejercicio1_practica1\bin\Debug\Ejercicio1_practica1.exe
+D:\Carrera\7mo Semestre\ing-sofw\codigo c#\Ejercicio1_practica1\bin\Debug\Ejercicio1_practica1.pdb
+D:\Carrera\7mo Semestre\ing-sofw\codigo c#\Ejercicio1_practica1\obj\Debug\Ejercicio1_practica1.csproj.AssemblyReference.cache
+D:\Carrera\7mo Semestre\ing-sofw\codigo c#\Ejercicio1_practica1\obj\Debug\Ejercicio1_practica1.Properties.Resources.resources
+D:\Carrera\7mo Semestre\ing-sofw\codigo c#\Ejercicio1_practica1\obj\Debug\Ejercicio1_practica1.csproj.GenerateResource.cache
+D:\Carrera\7mo Semestre\ing-sofw\codigo c#\Ejercicio1_practica1\obj\Debug\Ejercicio1_practica1.csproj.CoreCompileInputs.cache
+D:\Carrera\7mo Semestre\ing-sofw\codigo c#\Ejercicio1_practica1\obj\Debug\Ejercicio1_practica1.exe
+D:\Carrera\7mo Semestre\ing-sofw\codigo c#\Ejercicio1_practica1\obj\Debug\Ejercicio1_practica1.pdb
